@@ -16,6 +16,7 @@ I have built applications that manage workflows, store and process data, generat
 
 ## Featured Projects
 
+
 ### Smart Inventory Management System
 
 Enterprise inventory management platform with product management, supplier management, stock transactions, dashboard analytics, CSV and Excel reporting.
