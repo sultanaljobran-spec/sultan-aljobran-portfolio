@@ -1,22 +1,16 @@
 # Sultan Aljobran — Information Systems Graduate
 
-Entry-level Information Systems graduate focused on IT applications, systems analysis,
-database-backed solutions, SQL/Python workflows, technical reporting, and enterprise IT
-workflows.
+Entry-level Information Systems graduate focused on IT applications, systems analysis, database-backed solutions, SQL/Python workflows, technical reporting, and enterprise IT workflows.
 
 ---
 
 ## About Me
 
-I am an Information Systems graduate with portfolio experience building practical systems
-that connect business requirements with working applications, databases, dashboards, and
-reports. My projects focus on IT applications, systems analysis, database design,
-role-based access, workflow tracking, technical reporting, and Flask/SQLite application
-development.
+I am an Information Systems graduate with portfolio experience building practical systems that connect business requirements with working applications, databases, dashboards, and reports.
 
-I am seeking entry-level roles in Computing & IT, IT Applications, Systems Analysis,
-Data/Reporting, or Application Support where I can contribute to structured documentation,
-database-backed tools, reporting workflows, and application support processes.
+My projects focus on IT applications, systems analysis, database design, role-based access, workflow tracking, technical reporting, and Flask/SQLite application development.
+
+I am seeking entry-level roles in Computing & IT, IT Applications, Systems Analysis, Data/Reporting, or Application Support where I can contribute to structured documentation, database-backed tools, reporting workflows, and application support processes.
 
 ---
 
@@ -24,8 +18,7 @@ database-backed tools, reporting workflows, and application support processes.
 
 ### 1. Enterprise IT Operations & Application Support Platform
 
-A Flask-based enterprise IT operations platform for support tickets, application incidents,
-IT assets, SLA tracking, dashboards, reports, Excel exports, and audit logs.
+A Flask-based enterprise IT operations platform for support tickets, application incidents, IT assets, SLA tracking, dashboards, reports, Excel exports, and audit logs.
 
 **Highlights:**
 
@@ -43,8 +36,7 @@ IT assets, SLA tracking, dashboards, reports, Excel exports, and audit logs.
 
 ### 2. IT Risk & Compliance Tracker
 
-A Flask-based IT risk and compliance platform for assets, risk registers, controls,
-mitigation plans, compliance items, evidence records, dashboards, reports, and audit logs.
+A Flask-based IT risk and compliance platform for assets, risk registers, controls, mitigation plans, compliance items, evidence records, dashboards, reports, and audit logs.
 
 **Highlights:**
 
@@ -62,8 +54,7 @@ mitigation plans, compliance items, evidence records, dashboards, reports, and a
 
 ### 3. Smart Inventory Management System
 
-A business application project for managing products, suppliers, inventory transactions,
-low-stock alerts, dashboards, and operational reports.
+A business application project for managing products, suppliers, inventory transactions, low-stock alerts, dashboards, and operational reports.
 
 **Highlights:**
 
@@ -79,8 +70,7 @@ low-stock alerts, dashboards, and operational reports.
 
 ### 4. Sales Intelligence Dashboard
 
-A data and reporting project using SQL, Python, Pandas, and Power BI to prepare sales data,
-analyze performance, and present business metrics.
+A data and reporting project using SQL, Python, Pandas, and Power BI to prepare sales data, analyze performance, and present business metrics.
 
 **Highlights:**
 
@@ -96,8 +86,7 @@ analyze performance, and present business metrics.
 
 ### 5. Student Registration Database System
 
-A database design project for university registration workflows using SQL, ERD modeling,
-normalization, and reporting queries.
+A database design project for university registration workflows using SQL, ERD modeling, normalization, and reporting queries.
 
 **Highlights:**
 
@@ -113,18 +102,15 @@ normalization, and reporting queries.
 
 ## Skills
 
-**Systems & Applications:** Systems Analysis, Requirements Documentation, IT Applications,
-Application Support, Enterprise Workflows
+**Systems & Applications:** Systems Analysis, Requirements Documentation, IT Applications, Application Support, Enterprise Workflows
 
 **Databases & SQL:** SQL, SQLite, Database Design, ERD, Normalization, Data Modeling
 
 **Programming & Web:** Python, Flask, HTML, CSS, JavaScript
 
-**Data & Reporting:** Power BI, Pandas, Dashboard Design, Technical Reporting,
-Excel Export
+**Data & Reporting:** Power BI, Pandas, Dashboard Design, Technical Reporting, Excel Export
 
-**Governance & Operations:** SLA Tracking, Audit Logs, Risk Register, Controls,
-Compliance Tracking
+**Governance & Operations:** SLA Tracking, Audit Logs, Risk Register, Controls, Compliance Tracking
 
 ---
 
