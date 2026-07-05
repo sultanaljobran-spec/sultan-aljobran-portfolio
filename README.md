@@ -1,4 +1,4 @@
-# Sultan Aljobran — Information Systems Graduate
+﻿# Sultan Aljobran — Information Systems Graduate
 
 Entry-level Information Systems graduate focused on IT applications, systems analysis, database-backed solutions, SQL/Python workflows, technical reporting, and enterprise IT workflows.
 
