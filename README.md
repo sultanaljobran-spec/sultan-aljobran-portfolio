@@ -1,161 +1,119 @@
-# Sultan Aljobran
+# Sultan Aljobran — Information Systems Graduate
 
-**Information Systems Graduate | IT Applications | Systems Analysis | Database Systems | SQL & Python**
-
-Information Systems graduate focused on entry-level Computing & IT roles, with practical experience building database-backed applications, SQL/Python workflows, Flask/SQLite systems, and technical reporting tools. Interested in IT applications, systems analysis, application support concepts, database systems, and structured problem-solving for business and operational environments.
+Entry-level Information Systems graduate focused on IT applications, systems analysis, database-backed solutions, SQL/Python workflows, technical reporting, and enterprise IT workflows.
 
 ---
 
 ## About Me
 
-I am an Information Systems graduate with hands-on project experience in IT applications, systems analysis, database-backed solutions, and technical reporting. My work focuses on translating business and operational requirements into practical systems using SQL, Python, Flask, SQLite, HTML, CSS, and JavaScript.
+I am an Information Systems graduate with portfolio experience building practical systems that connect business requirements with working applications, databases, dashboards, and reports. My projects focus on IT applications, systems analysis, database design, role-based access, workflow tracking, technical reporting, and Flask/SQLite application development.
 
-I have built applications that manage workflows, store and process data, generate reports, and support operational tracking. These projects strengthened my understanding of database design, application logic, user workflows, reporting outputs, and application support concepts such as ticket tracking, inventory updates, registration records, and issue management.
+I am seeking entry-level roles in Computing & IT, IT Applications, Systems Analysis, Data/Reporting, or Application Support where I can contribute to structured documentation, database-backed tools, reporting workflows, and application support processes.
 
 ---
 
 ## Featured Projects
 
+### 1. Enterprise IT Operations & Application Support Platform
 
-### Smart Inventory Management System
+A Flask-based enterprise IT operations platform for support tickets, application incidents, IT assets, SLA tracking, dashboards, reports, Excel exports, and audit logs.
 
-Enterprise inventory management platform with product management, supplier management, stock transactions, dashboard analytics, CSV and Excel reporting.
+**Highlights:**
 
-- Supports IT application workflows through product records, supplier records, inventory transactions, and stock monitoring.
-- Demonstrates database-backed application design using Flask, SQLite, SQL, and structured CRUD operations.
-- Includes technical reporting through dashboard charts, CSV export, and Excel export for operational decision-making.
+- Role-based access for Admin, Manager, IT Support Agent, and Employee
+- Ticket and incident management workflows
+- Application and IT asset visibility
+- SLA tracking and overdue monitoring
+- Browser reports and Excel exports
 
-**Technologies:**
+**Tech:** Python, Flask, SQLite, SQLAlchemy, Bootstrap, Chart.js, Pandas, openpyxl
 
-- Python
-- Flask
-- SQLite
-- SQL
-- Chart.js
-- HTML
-- CSS
-- JavaScript
-- Excel Export
+**GitHub:** [Enterprise IT Operations & Application Support Platform](https://github.com/sultanaljobran-spec/enterprise-it-ops-platform)
+
+---
+
+### 2. IT Risk & Compliance Tracker
+
+A Flask-based IT risk and compliance platform for assets, risk registers, controls, mitigation plans, compliance items, evidence records, dashboards, reports, and audit logs.
+
+**Highlights:**
+
+- Role-based dashboards for Admin, Manager, Risk Analyst, and Control Owner
+- Risk scoring using impact and likelihood
+- Risk-control mapping and mitigation tracking
+- Compliance checklist and evidence records
+- Browser reports and Excel exports
+
+**Tech:** Python, Flask, SQLite, SQLAlchemy, Bootstrap, Chart.js, Pandas, openpyxl
+
+**GitHub:** [IT Risk & Compliance Tracker](https://github.com/sultanaljobran-spec/it-risk-compliance-tracker)
+
+---
+
+### 3. Smart Inventory Management System
+
+A business application project for managing products, suppliers, inventory transactions, low-stock alerts, dashboards, and operational reports.
+
+**Highlights:**
+
+- Supports product, supplier, and stock transaction workflows
+- Uses a database-backed Flask/SQLite structure for application records
+- Includes low-stock visibility, dashboard summaries, and reporting exports
+
+**Tech:** Python, Flask, SQLite, SQL, Chart.js, HTML, CSS, JavaScript, Excel Export
 
 **GitHub:** [Smart Inventory Management System](https://github.com/sultanaljobran-spec/smart-inventory-management-system)
 
 ---
 
-### IT Helpdesk AI Ticketing System
+### 4. Sales Intelligence Dashboard
 
-AI-powered IT support ticket management system with machine learning classification, reporting dashboards, ticket tracking, and support analytics.
+A data and reporting project using SQL, Python, Pandas, and Power BI to prepare sales data, analyze performance, and present business metrics.
 
-- Applies application support concepts through ticket logging, status tracking, prioritization, and support workflow management.
-- Uses Flask, SQLite, SQL, and Python to manage support data and automate parts of the ticket classification process.
-- Provides reporting and analytics features that help summarize support activity and common issue categories.
+**Highlights:**
 
-**Technologies:**
+- Demonstrates SQL/Python workflows for data preparation and reporting
+- Uses Pandas for data processing and Power BI for dashboard visuals
+- Presents structured metrics for technical reporting and decision support
 
-- Python
-- Flask
-- SQLite
-- SQL
-- Machine Learning
-- HTML
-- CSS
-- JavaScript
-
-**GitHub:** [IT Helpdesk AI Ticketing System](https://github.com/sultanaljobran-spec/it-helpdesk-ai-ticket-classifier)
-
----
-
-### Student Registration Database System
-
-University registration database system demonstrating database design, normalization, ERD modeling, SQL reporting, and academic analytics.
-
-- Demonstrates core database systems knowledge through ERD modeling, normalization, relational tables, and SQL queries.
-- Supports academic workflows such as student records, course registration, and structured data retrieval.
-- Highlights systems analysis skills by organizing requirements into a clear database structure and reporting outputs.
-
-**Technologies:**
-
-- SQL
-- SQLite
-- Database Design
-- ERD
-- Normalization
-- Data Modeling
-
-**GitHub:** [Student Registration Database System](https://github.com/sultanaljobran-spec/student-registration-database-system)
-
----
-
-### Cybersecurity Risk Management Dashboard
-
-Enterprise cybersecurity governance platform featuring risk registers, compliance mapping, incident management, mitigation tracking, executive dashboards, and CSV/Excel reporting.
-
-- Shows how IT governance data can be organized into structured records, workflows, and management dashboards.
-- Demonstrates database-backed tracking for risks, incidents, mitigation actions, compliance mappings, and reporting.
-- Supports technical reporting through executive dashboards, CSV export, and Excel export.
-
-**Technologies:**
-
-- Python
-- Flask
-- SQLite
-- SQL
-- Chart.js
-- Cybersecurity Risk Management
-- IT Governance
-- Compliance
-- Incident Management
-- Excel Export
-
-**GitHub:** [Cybersecurity Risk Management Dashboard](https://github.com/sultanaljobran-spec/cybersecurity-risk-management-dashboard)
-
----
-
-### Sales Intelligence Dashboard
-
-Business intelligence and sales analytics project with SQL reporting, Python data processing, dashboard analytics, and Power BI integration.
-
-- Demonstrates SQL/Python workflows for preparing, processing, and reporting business data.
-- Supports technical reporting through structured metrics, dashboard visuals, and Power BI integration.
-- Shows the ability to connect database queries, data processing, and reporting outputs for decision support.
-
-**Technologies:**
-
-- SQL
-- Python
-- Pandas
-- Power BI
-- Business Intelligence
-- Data Analytics
+**Tech:** SQL, Python, Pandas, Power BI, Dashboard Design, Technical Reporting
 
 **GitHub:** [Sales Intelligence Dashboard](https://github.com/sultanaljobran-spec/sales-intelligence-dashboard)
 
 ---
 
-## Technical Skills
+### 5. Student Registration Database System
 
-- SQL
-- Python
-- Flask
-- SQLite
-- Database Systems
-- Database Design
-- ERD
-- Data Modeling
-- Systems Analysis
-- IT Applications
-- Application Support Concepts
-- Technical Reporting
-- HTML
-- CSS
-- JavaScript
-- Chart.js
-- Pandas
-- Power BI
-- Excel Export
+A database design project for university registration workflows using SQL, ERD modeling, normalization, and reporting queries.
+
+**Highlights:**
+
+- Demonstrates relational database design, ERD planning, and normalization
+- Supports student, course, and registration data structures
+- Includes SQL queries for reporting and structured data retrieval
+
+**Tech:** SQL, SQLite, Database Design, ERD, Normalization, Data Modeling
+
+**GitHub:** [Student Registration Database System](https://github.com/sultanaljobran-spec/student-registration-database-system)
+
+---
+
+## Skills
+
+**Systems & Applications:** Systems Analysis, Requirements Documentation, IT Applications, Application Support, Enterprise Workflows
+
+**Databases & SQL:** SQL, SQLite, Database Design, ERD, Normalization, Data Modeling
+
+**Programming & Web:** Python, Flask, HTML, CSS, JavaScript
+
+**Data & Reporting:** Power BI, Pandas, Dashboard Design, Technical Reporting, Excel Export
+
+**Governance & Operations:** SLA Tracking, Audit Logs, Risk Register, Controls, Compliance Tracking
 
 ---
 
 ## Contact
 
+**GitHub:** [https://github.com/sultanaljobran-spec](https://github.com/sultanaljobran-spec)  
 **LinkedIn:** [https://www.linkedin.com/in/sultan-al-jobran-3525ab2b2/](https://www.linkedin.com/in/sultan-al-jobran-3525ab2b2/)  
-**GitHub:** [https://github.com/sultanaljobran-spec](https://github.com/sultanaljobran-spec)
+**Email:** [sultan.aljobran@gmail.com](mailto:sultan.aljobran@gmail.com)
