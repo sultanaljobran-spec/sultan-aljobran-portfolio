@@ -2,7 +2,7 @@
 
 I’m a University of Bahrain graduate interested in enterprise automation, ERP integration and data analytics. My projects cover the full workflow from documenting requirements and designing databases to building applications and reports.
 
-[GitHub profile](https://github.com/sultanaljobran-spec) · [LinkedIn](https://www.linkedin.com/in/sultan-al-jobran-3525ab2b2/)
+[GitHub profile](https://github.com/sultanaljobran-spec) · [LinkedIn](https://www.linkedin.com/in/sultan-aljobran/)
 
 ## Featured Projects
 
@@ -128,6 +128,6 @@ A database design project for university registration workflows using SQL, ERD m
 
 **GitHub:** [https://github.com/sultanaljobran-spec](https://github.com/sultanaljobran-spec)
 
-**LinkedIn:** [https://www.linkedin.com/in/sultan-al-jobran-3525ab2b2/](https://www.linkedin.com/in/sultan-al-jobran-3525ab2b2/)
+**LinkedIn:** [https://www.linkedin.com/in/sultan-aljobran/](https://www.linkedin.com/in/sultan-aljobran/)
 
 **Email:** [sultan.aljobran@gmail.com](mailto:sultan.aljobran@gmail.com)
