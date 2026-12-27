@@ -1,22 +1,24 @@
-﻿# Sultan Aljobran — Information Systems Graduate
+# Sultan Aljobran · Information Systems Portfolio
 
-Entry-level Information Systems graduate focused on IT applications, systems analysis, database-backed solutions, SQL/Python workflows, technical reporting, and enterprise IT workflows.
+I’m a University of Bahrain graduate interested in enterprise automation, ERP integration and data analytics. My projects cover the full workflow from documenting requirements and designing databases to building applications and reports.
 
----
-
-## About Me
-
-I am an Information Systems graduate with portfolio experience building practical systems that connect business requirements with working applications, databases, dashboards, and reports.
-
-My projects focus on IT applications, systems analysis, database design, role-based access, workflow tracking, technical reporting, and Flask/SQLite application development.
-
-I am seeking entry-level roles in Computing & IT, IT Applications, Systems Analysis, Data/Reporting, or Application Support where I can contribute to structured documentation, database-backed tools, reporting workflows, and application support processes.
-
----
+[GitHub profile](https://github.com/sultanaljobran-spec) · [LinkedIn](https://www.linkedin.com/in/sultan-al-jobran-3525ab2b2/)
 
 ## Featured Projects
 
-### 1. Enterprise IT Operations & Application Support Platform
+### 1. Northstar · AI-assisted invoice matching
+
+**[Try the interactive demo](https://sultanaljobran-spec.github.io/northstar-invoice-automation/)** · [Watch the 38-second video](https://sultanaljobran-spec.github.io/northstar-invoice-automation/media/Northstar-Heart-HD.mp4) · [Explore the project](https://github.com/sultanaljobran-spec/northstar-invoice-automation)
+
+A supplier invoices five units, but only four remain on the purchase order. Northstar flags the extra unit and shows the reviewer which line needs attention.
+
+I built Northstar with React, TypeScript, FastAPI, PostgreSQL and a local AI model. It compares invoice data with Odoo purchase orders. The public demo simulates the workflow with sample data.
+
+The application uses read-only ERP access and keeps financial dispatch disabled. The implementation is private.
+
+---
+
+### 2. Enterprise IT Operations & Application Support Platform
 
 A Flask-based enterprise IT operations platform for support tickets, application incidents, IT assets, SLA tracking, dashboards, reports, Excel exports, and audit logs.
 
@@ -34,7 +36,7 @@ A Flask-based enterprise IT operations platform for support tickets, application
 
 ---
 
-### 2. IT Risk & Compliance Tracker
+### 3. IT Risk & Compliance Tracker
 
 A Flask-based IT risk and compliance platform for assets, risk registers, controls, mitigation plans, compliance items, evidence records, dashboards, reports, and audit logs.
 
@@ -49,22 +51,6 @@ A Flask-based IT risk and compliance platform for assets, risk registers, contro
 **Tech:** Python, Flask, SQLite, SQLAlchemy, Bootstrap, Chart.js, Pandas, openpyxl
 
 **GitHub:** [IT Risk & Compliance Tracker](https://github.com/sultanaljobran-spec/it-risk-compliance-tracker)
-
----
-
-### 3. Smart Inventory Management System
-
-A business application project for managing products, suppliers, inventory transactions, low-stock alerts, dashboards, and operational reports.
-
-**Highlights:**
-
-- Supports product, supplier, and stock transaction workflows
-- Uses a database-backed Flask/SQLite structure for application records
-- Includes low-stock visibility, dashboard summaries, and reporting exports
-
-**Tech:** Python, Flask, SQLite, SQL, Chart.js, HTML, CSS, JavaScript, Excel Export
-
-**GitHub:** [Smart Inventory Management System](https://github.com/sultanaljobran-spec/smart-inventory-management-system)
 
 ---
 
@@ -84,7 +70,31 @@ A data and reporting project using SQL, Python, Pandas, and Power BI to prepare 
 
 ---
 
-### 5. Student Registration Database System
+### 5. IT Helpdesk AI Ticketing System
+
+Support staff can review AI suggestions during triage, search and update tickets, track status and export records.
+
+[Explore the helpdesk project](https://github.com/sultanaljobran-spec/it-helpdesk-ai-ticket-classifier)
+
+---
+
+### 6. Smart Inventory Management System
+
+A business application project for managing products, suppliers, inventory transactions, low-stock alerts, dashboards, and operational reports.
+
+**Highlights:**
+
+- Supports product, supplier, and stock transaction workflows
+- Uses a database-backed Flask/SQLite structure for application records
+- Includes low-stock visibility, dashboard summaries, and reporting exports
+
+**Tech:** Python, Flask, SQLite, SQL, Chart.js, HTML, CSS, JavaScript, Excel Export
+
+**GitHub:** [Smart Inventory Management System](https://github.com/sultanaljobran-spec/smart-inventory-management-system)
+
+---
+
+### 7. Student Registration Database System
 
 A database design project for university registration workflows using SQL, ERD modeling, normalization, and reporting queries.
 
@@ -104,9 +114,9 @@ A database design project for university registration workflows using SQL, ERD m
 
 **Systems & Applications:** Systems Analysis, Requirements Documentation, IT Applications, Application Support, Enterprise Workflows
 
-**Databases & SQL:** SQL, SQLite, Database Design, ERD, Normalization, Data Modeling
+**Databases & SQL:** SQL, PostgreSQL, SQLite, Database Design, ERD, Normalization, Data Modeling
 
-**Programming & Web:** Python, Flask, HTML, CSS, JavaScript
+**Programming & Web:** Python, FastAPI, React, TypeScript, Flask, HTML, CSS, JavaScript
 
 **Data & Reporting:** Power BI, Pandas, Dashboard Design, Technical Reporting, Excel Export
 
